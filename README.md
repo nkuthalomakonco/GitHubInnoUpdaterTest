@@ -17,14 +17,14 @@ Put this project in that repository.
 Edit `MainForm.cs`:
 
 ```csharp
-private const string GitHubOwner = "YOUR_GITHUB_USERNAME";
-private const string GitHubRepo = "YOUR_REPOSITORY";
+private const string GitHubOwner = "nkuthalomakonco";
+private const string GitHubRepo = "GitHubInnoUpdaterTest";
 ```
 
 Example:
 
 ```csharp
-private const string GitHubOwner = "john";
+private const string GitHubOwner = "nkuthalomakonco";
 private const string GitHubRepo = "GitHubInnoUpdaterTest";
 ```
 
