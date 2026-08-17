@@ -29,6 +29,9 @@ UninstallDisplayName={#AppName}
 CloseApplications=yes
 RestartApplications=yes
 
+SetupIconFile=green_icon.ico
+UninstallDisplayIcon={app}\GitHubInnoUpdaterTest.exe
+
 [Files]
 Source: "publish\*"; DestDir: "{app}"; Flags: ignoreversion recursesubdirs createallsubdirs
 
