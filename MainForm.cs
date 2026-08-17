@@ -51,6 +51,9 @@ public sealed class MainForm : Form
 
         Log($"Application started. Version {GetInstalledVersion()}");
         Log($"GitHub repository: {GitHubOwner}/{GitHubRepo}");
+
+        //InitializeComponent();
+        Icon = new Icon(Path.Combine(Application.StartupPath, "green_icon.ico"));
     }
 
     private static string GetInstalledVersion()
@@ -68,6 +71,16 @@ public sealed class MainForm : Form
 
     private void InitializeComponent()
     {
+        System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(MainForm));
+        SuspendLayout();
+        // 
+        // MainForm
+        // 
+        ClientSize = new Size(282, 253);
+        //Icon = (Icon)resources.GetObject("$this.Icon");
+        
+        Name = "MainForm";
+        ResumeLayout(false);
 
     }
 
