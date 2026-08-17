@@ -66,6 +66,11 @@ public sealed class MainForm : Form
         logBox.AppendText($"[{DateTime.Now:HH:mm:ss}] {message}{Environment.NewLine}");
     }
 
+    private void InitializeComponent()
+    {
+
+    }
+
     private async Task CheckForUpdateAsync()
     {
         if (GitHubOwner == "YOUR_GITHUB_USERNAME" ||
