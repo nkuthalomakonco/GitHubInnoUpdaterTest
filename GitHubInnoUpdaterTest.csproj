@@ -9,9 +9,9 @@
 
     <AssemblyName>GitHubInnoUpdaterTest</AssemblyName>
     <RootNamespace>GitHubInnoUpdaterTest</RootNamespace>
-    <Version>1.0.4</Version>
-    <AssemblyVersion>1.0.4.0</AssemblyVersion>
-    <FileVersion>1.0.4.0</FileVersion>
+    <Version>1.0.5</Version>
+    <AssemblyVersion>1.0.5.0</AssemblyVersion>
+    <FileVersion>1.0.5.0</FileVersion>
   </PropertyGroup>
 
   <ItemGroup>
@@ -28,5 +28,9 @@
       <LastGenOutput>Settings.Designer.cs</LastGenOutput>
     </None>
   </ItemGroup>
-
+  
+  <PropertyGroup>
+    <ApplicationIcon>green_icon.ico</ApplicationIcon>
+  </PropertyGroup>
+  
 </Project>
