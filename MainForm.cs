@@ -73,8 +73,8 @@ public sealed class MainForm : Form
 
     private async Task CheckForUpdateAsync()
     {
-        if (GitHubOwner == "YOUR_GITHUB_USERNAME" ||
-            GitHubRepo == "YOUR_REPOSITORY")
+        if (GitHubOwner == "nkuthalomakonco" ||
+            GitHubRepo == "https://github.com/nkuthalomakonco/GitHubInnoUpdaterTest.git")
         {
             MessageBox.Show(
                 "Edit GitHubOwner and GitHubRepo in MainForm.cs first.",
